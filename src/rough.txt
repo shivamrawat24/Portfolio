@@ -1,0 +1,2 @@
+in the receiver section i have to route the element like we route the different pages 
+same as pages we have to route the project, skills, education section with receiver component
