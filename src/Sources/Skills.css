@@ -1,0 +1,130 @@
+.skills{
+    height: auto;
+    width: 100%;
+    background-color: rebeccapurple;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+.skills .skills-storage{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+/* .skills hr{
+    height: 90%;
+    color: white;
+} */
+.skills h1{
+    font-size: 32px;
+    margin: 30px;
+}
+.skills h1:hover{
+    text-decoration: underline;
+}
+.skills-storage .frontend-skills{
+    height: 440px;
+    width: 500px;
+    background-color:green;
+    border: 5px solid;
+    border-radius: 19px;
+    box-shadow: 0px 0px 10px 0px;
+    margin: 100px;
+    padding: 70px 130px;
+    font-size: 24px;
+
+}
+.skills-storage .frontend-skills:hover{
+    height: 450px;
+    width: 510px;
+    background-color: lightgreen;
+}
+
+.frontend-skills h3{
+    font-size: 34px;
+    font-weight: 600;
+}
+.frontend-skills ol{
+    list-style: none;
+}
+.skills-storage .backend-skills{
+    height: 440px;
+    width: 500px;
+    background-color:green;
+    border: 5px solid;
+    border-radius: 19px;
+    box-shadow: 0px 0px 10px 0px;
+    margin: 100px;
+    padding: 100px 130px;
+    font-size: 24px;
+
+}
+.skills-storage .backend-skills:hover{
+    height: 450px;
+    width: 510px;
+    background-color: lightgreen;
+}
+.backend-skills h3{
+    font-size: 34px;
+    font-weight: 600;
+}
+.backend-skills ol{
+    list-style: none;
+}
+.skills .skills-storage2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+.skills-storage2 .database-skills{
+    height: 440px;
+    width: 500px;
+    background-color:green;
+    border: 5px solid;
+    border-radius: 19px;
+    box-shadow: 0px 0px 10px 0px;
+    margin: 100px;
+    padding: 150px 160px;
+    font-size: 24px;
+
+}
+.skills-storage2 .database-skills:hover{
+    height: 450px;
+    width: 510px;
+    background-color: lightgreen;
+}
+.database-skills h3{
+    font-size: 34px;
+    font-weight: 600;
+}
+.database-skills ol{
+    list-style: none;
+}
+.skills-storage2 .other-skills{
+    height: 440px;
+    width: 500px;
+    background-color:green;
+    border: 5px solid;
+    border-radius: 19px;
+    box-shadow: 0px 0px 10px 0px;
+    margin: 100px;
+    padding: 120px 100px;
+    font-size: 24px;
+
+}
+.skills-storage2 .other-skills:hover{
+    height: 450px;
+    width: 510px;
+    background-color: lightgreen;
+}
+.other-skills h3{
+    font-size: 34px;
+    font-weight: 600;
+}
+.other-skills ol{
+    list-style: none;
+}
