@@ -26,7 +26,7 @@ function Skills() {
           </ol>
         </div>
         </div>
-        <hr />
+        {/* <hr /> */}
         <div className="skills-storage2">
         
         <div className="database-skills">
